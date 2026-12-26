@@ -2,7 +2,9 @@
 
 夜里水位下降，旧港的入口又露出来了。用钩索拽回落单的海盗，抓住重甲巨人飞身突入，或把燃烧的火药桶拖进敌群。每次清房，挑一件遗物，再选一条航路。
 
-这是安卓版的公开发布仓库。安装包和版本说明见 [GitHub Releases](https://github.com/junnhwan/underport/releases)。
+**[下载安卓版 1.0.0 · 约 110 MiB](https://github.com/junnhwan/underport/releases/download/v1.0.0/Underport.apk)** · [备用线路（第三方）](https://gh-proxy.org/https://github.com/junnhwan/underport/releases/download/v1.0.0/Underport.apk) · [完整版本说明](https://github.com/junnhwan/underport/releases/tag/v1.0.0)
+
+[最新版发布页](https://github.com/junnhwan/underport/releases/latest) · [文件校验值](SHA256SUMS.txt) · [更新清单](update.json)
 
 ## 在手机上玩
 
